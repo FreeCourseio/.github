@@ -1,8 +1,6 @@
 <div align="center">
 
-# FreeCourse.io
-
-### Learn anything, absolutely free.
+[![FreeCourse.io](https://raw.githubusercontent.com/FreeCourseio/.github/main/profile/banner.png)](https://freecourse.io)
 
 [![Website](https://img.shields.io/badge/Website-freecourse.io-0A66C2?style=for-the-badge)](https://freecourse.io)
 [![Telegram](https://img.shields.io/badge/Telegram-Join%20Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/coursevania)
